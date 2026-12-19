@@ -10,4 +10,4 @@ The latest stable version fo the package is available from CRAN, and can be inst
 install.packages("smfsb")
 ```
 
-
+See the book's website: <https://github.com/darrenjw/smfsb/> for further details.
